@@ -1,0 +1,487 @@
+################################################
+# SEQUENCE 2 : CONFIGURATION / DEMARRAGE
+################################################
+
+========== 1. EXTENSIONS GNOME ==========
+['user-theme@gnome-shell-extensions.gcampax.github.com', 'live-lockscreen@nick-redwill', 'arcmenu@arcmenu.com', 'caffeine@patapon.info', 'clipboard-indicator@tudmotu.com', 'allowlockedremotedesktop@kamens.us', 'desaturated-tray-icons@cr1337.github.com', 'just-perfection-desktop@just-perfection', 'quick-sound-switcher@dustin-hawkins', 'drive-menu@gnome-shell-extensions.gcampax.github.com', 'compiz-alike-magic-lamp-effect@hermes83.github.com', 'custom-hot-corners-extended@G-dH.github.com', 'gtk4-ding@smedius.gitlab.com', 'ding@rastersoft.com', 'tiling-assistant@ubuntu.com', 'ubuntu-dock@ubuntu.com']
+['dash2dock-lite@icedman.github.com', 'dash-to-dock@micxgx.gmail.com', 'dash-to-panel@jderose9.github.com']
+false
+
+========== 2. CONFIGURATION UBUNTU DOCK ==========
+[/]
+show-trash=true
+
+========== 3. CONFIGURATION JUST PERFECTION ==========
+
+========== 4. PROFIL DCONF ==========
+
+========== 5. BASES DCONF ==========
+total 20
+drwxr-xr-x 3 root root 4096 sept. 14 21:08 .
+drwxr-xr-x 4 root root 4096 sept. 14 21:05 ..
+-rw-r--r-- 1 root root 5547 sept. 14 21:08 ibus
+drwxr-xr-x 2 root root 4096 sept. 14 21:08 ibus.d
+
+========== 6. ERREURS SYSTEME AU DEMARRAGE ==========
+nov. 06 16:53:29 MonOrdinateur bluetoothd[949]: profiles/sap/server.c:sap_server_register() Sap driver initialization failed.
+nov. 06 16:53:29 MonOrdinateur bluetoothd[949]: sap-server: Operation not permitted (1)
+nov. 06 16:53:29 MonOrdinateur bluetoothd[949]: Failed to set mode: Failed (0x03)
+nov. 06 16:53:32 MonOrdinateur gdm-autologin][1307]: gkr-pam: couldn't unlock the login keyring.
+nov. 06 16:53:32 MonOrdinateur gdm3[1299]: Gdm: on_display_added: assertion 'GDM_IS_REMOTE_DISPLAY (display)' failed
+nov. 06 16:53:32 MonOrdinateur gdm3[1299]: Gdm: on_display_removed: assertion 'GDM_IS_REMOTE_DISPLAY (display)' failed
+nov. 06 16:53:33 MonOrdinateur systemd[1315]: Failed to start app-gnome-gnome\x2dkeyring\x2dpkcs11-1494.scope - Application launched by gnome-session-binary.
+nov. 06 16:53:33 MonOrdinateur systemd[1315]: Failed to start app-gnome-gnome\x2dkeyring\x2dsecrets-1492.scope - Application launched by gnome-session-binary.
+nov. 06 16:53:35 MonOrdinateur wpa_supplicant[1099]: bgscan simple: Failed to enable signal strength monitoring
+
+========== 7. JOURNAL GNOME SHELL ==========
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Running GNOME Shell (using mutter 46.2) as a Wayland display server
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Made thread 'KMS thread' realtime scheduled
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Device '/dev/dri/card1' prefers shadow buffer
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Added device '/dev/dri/card1' (i915) using atomic mode setting.
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Created gbm renderer for '/dev/dri/card1'
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: GPU /dev/dri/card1 selected primary from builtin panel presence
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Obtained a high priority EGL context
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Obtained a high priority EGL context
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Using public X11 display :0, (using :1 for managed services)
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Using Wayland display name 'wayland-0'
+nov. 06 16:53:34 MonOrdinateur gnome-shell[1509]: Unset XDG_SESSION_ID, getCurrentSessionProxy() called outside a user session. Asking logind directly.
+nov. 06 16:53:34 MonOrdinateur gnome-shell[1509]: Will monitor session 1
+nov. 06 16:53:34 MonOrdinateur gnome-shell[1509]: Gio.UnixInputStream has been moved to a separate platform-specific library. Please update your code to use GioUnix.InputStream instead.
+                                                  0 inhibit() ["resource:///org/gnome/shell/misc/loginManager.js":209:8]
+                                                  1 InterpretGeneratorResume() ["self-hosted":1461:33]
+                                                  2 AsyncFunctionNext() ["self-hosted":852:26]
+                                                  3 anonymous() ["resource:///org/gnome/shell/ui/init.js":21:19]
+nov. 06 16:53:35 MonOrdinateur gnome-shell[1509]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+nov. 06 16:53:35 MonOrdinateur gnome-shell[1509]: Remote desktop connections while screen is locked are now ENABLED
+nov. 06 16:53:36 MonOrdinateur gnome-shell[1509]: Install Poppler for proper fallback pdf thumbnailing 
+                                                   Error: Requiring Poppler, version none: Typelib file for namespace 'Poppler' (any version) not found
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: loading default theme (Adwaita)
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: GNOME Shell started at Fri Nov 06 2026 16:53:34 GMT+0100 (heure normale d’Europe centrale)
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: Registering session with GDM
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: Launching Adw-DING process
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: Adw-DING enabled.
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: com.desktop.dingextension DBus Name Acquired
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: Adw-DING: (gjs:2147): Gjs-Console-CRITICAL **: 16:53:37.890: Install Poppler for proper fallback pdf thumbnailing 
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: Adw-DING:  Error: Requiring Poppler, version none: Typelib file for namespace 'Poppler' (any version) not found
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: Launching DING process
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: Detected async api for thumbnails
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: (gjs:2162): Gjs-WARNING **: 16:53:39.338: GLib.unix_signal_add has been moved to a separate platform-specific library. Please update your code to use GLibUnix.signal_add instead.
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: 0 DesktopManager() ["/usr/share/gnome-shell/extensions/ding@rastersoft.com/app/desktopManager.js":264:12]
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: 1 anonymous() ["/usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js":180:25]
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: 2 anonymous() ["/usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js":197:20]
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: 3 <TOP LEVEL> ["/usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js":206:12]
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: ** Message: 16:53:39.424: Connecting to org.freedesktop.Tracker3.Miner.Files
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: DBus interface for Switcheroo control (net.hadess.SwitcherooControl) is now available.
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: DBus interface for Gvfs daemon (org.gtk.vfs.Metadata) is now available.
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: Received notification for window. 0 notifications remaining.
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: DBus interface for Nautilus (org.gnome.Nautilus.FileOperations2) is now available.
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: DBus interface for Nautilus (org.freedesktop.FileManager1) is now available.
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: Adw-DING: Gjs-Console-Message: 16:53:39.678: Local install detected, updating icon cache...
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: DBus interface for File-roller (org.gnome.ArchiveManager1) is now available.
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: Adw-DING: Gjs-Console-Message: 16:53:39.785: System does not support accent colors
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: Adw-DING: Gjs-Console-Message: 16:53:39.794: System animations are enabled
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: GNOME nautilus 46.4
+nov. 06 16:53:40 MonOrdinateur gnome-shell[1509]: Adw-DING: Gjs-Console-Message: 16:53:40.000: Already up-to-date: com.desktop.ding.svg
+nov. 06 16:53:40 MonOrdinateur gnome-shell[1509]: Adw-DING: Gjs-Console-Message: 16:53:40.037: Already up-to-date: com.desktop.ding.desktop
+nov. 06 16:53:40 MonOrdinateur gnome-shell[1509]: Making Wayland window type Desktop with Meta.WaylandClient API
+nov. 06 16:54:36 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:54:36 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:31 MonOrdinateur gnome-shell[1509]: Could not open device /dev/input/event16: Could not get device info for path /dev/input/event16: Aucun fichier ou dossier de ce nom
+nov. 06 17:03:31 MonOrdinateur gnome-shell[1509]: Could not open device /dev/input/event14: Could not get device info for path /dev/input/event14: Aucun fichier ou dossier de ce nom
+nov. 06 17:03:31 MonOrdinateur gnome-shell[1509]: Could not open device /dev/input/event13: GDBus.Error:System.Error.ENODEV: No such device
+nov. 06 17:03:31 MonOrdinateur gnome-shell[1509]: Could not open device /dev/input/event15: Could not get device info for path /dev/input/event15: Aucun fichier ou dossier de ce nom
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: Could not open device /dev/input/event15: Could not get device info for path /dev/input/event15: Aucun fichier ou dossier de ce nom
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: Could not open device /dev/input/event14: GDBus.Error:System.Error.ENODEV: No such device
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: Could not open device /dev/input/event13: GDBus.Error:System.Error.ENODEV: No such device
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:50 MonOrdinateur gnome-shell[1509]: DING: (gjs:2162): Gdk-WARNING **: 17:03:50.259: Tried to map a popup with a non-top most parent
+nov. 06 17:04:31 MonOrdinateur gnome-shell[1509]: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+nov. 06 17:05:22 MonOrdinateur gnome-shell[1509]: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+nov. 06 17:22:14 MonOrdinateur gnome-shell[1509]: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+
+========== 8. JOURNAL GNOME ET EXTENSIONS ==========
+nov. 06 16:53:25 MonOrdinateur systemd[1]: systemd-pcrextend.socket - TPM2 PCR Extension (Varlink) was skipped because of an unmet condition check (ConditionSecurity=measured-uki).
+nov. 06 16:53:28 MonOrdinateur systemd[1]: Listening on systemd-sysext.socket - System Extension Image Management (Varlink).
+nov. 06 16:53:32 MonOrdinateur systemd[1315]: Created slice app-gnome\x2dsession\x2dmanager.slice - Slice /app/gnome-session-manager.
+nov. 06 16:53:32 MonOrdinateur systemd[1315]: Reached target gnome-session-wayland.target - GNOME Wayland Session.
+nov. 06 16:53:32 MonOrdinateur systemd[1315]: Starting gnome-session-monitor.service - Monitor Session leader for GNOME Session...
+nov. 06 16:53:32 MonOrdinateur systemd[1315]: Started gnome-session-monitor.service - Monitor Session leader for GNOME Session.
+nov. 06 16:53:32 MonOrdinateur systemd[1315]: Reached target gnome-session-pre.target - Tasks to be run before GNOME Session starts.
+nov. 06 16:53:32 MonOrdinateur systemd[1315]: Starting gnome-session-manager@ubuntu.service - GNOME Session Manager (session: ubuntu)...
+nov. 06 16:53:33 MonOrdinateur systemd[1315]: Failed to start app-gnome-gnome\x2dkeyring\x2dpkcs11-1494.scope - Application launched by gnome-session-binary.
+nov. 06 16:53:33 MonOrdinateur systemd[1315]: Failed to start app-gnome-gnome\x2dkeyring\x2dsecrets-1492.scope - Application launched by gnome-session-binary.
+nov. 06 16:53:33 MonOrdinateur systemd[1315]: Started app-gnome-gnome\x2dkeyring\x2dssh-1497.scope - Application launched by gnome-session-binary.
+nov. 06 16:53:33 MonOrdinateur systemd[1315]: Started gnome-session-manager@ubuntu.service - GNOME Session Manager (session: ubuntu).
+nov. 06 16:53:33 MonOrdinateur systemd[1315]: Reached target gnome-session-manager.target - GNOME Session Manager is ready.
+nov. 06 16:53:33 MonOrdinateur systemd[1315]: Started app-gnome-at\x2dspi\x2ddbus\x2dbus-1508.scope - Application launched by gnome-session-binary.
+nov. 06 16:53:33 MonOrdinateur gnome-session[1475]: gnome-session-binary[1475]: GnomeDesktop-WARNING: Could not create transient scope for PID 1512: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+nov. 06 16:53:33 MonOrdinateur gnome-session-binary[1475]: GnomeDesktop-WARNING: Could not create transient scope for PID 1512: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Running GNOME Shell (using mutter 46.2) as a Wayland display server
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Made thread 'KMS thread' realtime scheduled
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Device '/dev/dri/card1' prefers shadow buffer
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Added device '/dev/dri/card1' (i915) using atomic mode setting.
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Created gbm renderer for '/dev/dri/card1'
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: GPU /dev/dri/card1 selected primary from builtin panel presence
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Obtained a high priority EGL context
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Obtained a high priority EGL context
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Using public X11 display :0, (using :1 for managed services)
+nov. 06 16:53:33 MonOrdinateur gnome-shell[1509]: Using Wayland display name 'wayland-0'
+nov. 06 16:53:33 MonOrdinateur at-spi-dbus-bus.desktop[1524]: dbus-daemon[1524]: Activating service name='org.a11y.atspi.Registry' requested by ':1.0' (uid=1000 pid=1509 comm="/usr/bin/gnome-shell" label="unconfined")
+nov. 06 16:53:33 MonOrdinateur dbus-daemon[951]: [system] Activating via systemd: service name='org.freedesktop.ColorManager' unit='colord.service' requested by ':1.40' (uid=1000 pid=1509 comm="/usr/bin/gnome-shell" label="unconfined")
+nov. 06 16:53:34 MonOrdinateur gnome-shell[1509]: Unset XDG_SESSION_ID, getCurrentSessionProxy() called outside a user session. Asking logind directly.
+nov. 06 16:53:34 MonOrdinateur gnome-shell[1509]: Will monitor session 1
+nov. 06 16:53:34 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating service name='org.gnome.Shell.Screencast' requested by ':1.34' (uid=1000 pid=1509 comm="/usr/bin/gnome-shell" label="unconfined")
+nov. 06 16:53:34 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating service name='org.gnome.Shell.CalendarServer' requested by ':1.34' (uid=1000 pid=1509 comm="/usr/bin/gnome-shell" label="unconfined")
+nov. 06 16:53:34 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating via systemd: service name='org.gnome.evolution.dataserver.Sources5' unit='evolution-source-registry.service' requested by ':1.40' (uid=1000 pid=1644 comm="/usr/libexec/gnome-shell-calendar-server" label="unconfined")
+nov. 06 16:53:34 MonOrdinateur dbus-daemon[951]: [system] Activating via systemd: service name='org.freedesktop.PackageKit' unit='packagekit.service' requested by ':1.40' (uid=1000 pid=1509 comm="/usr/bin/gnome-shell" label="unconfined")
+nov. 06 16:53:34 MonOrdinateur dbus-daemon[951]: [system] Activating via systemd: service name='org.freedesktop.UPower' unit='upower.service' requested by ':1.40' (uid=1000 pid=1509 comm="/usr/bin/gnome-shell" label="unconfined")
+nov. 06 16:53:34 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating service name='org.gnome.Shell.Notifications' requested by ':1.34' (uid=1000 pid=1509 comm="/usr/bin/gnome-shell" label="unconfined")
+nov. 06 16:53:34 MonOrdinateur systemd[1315]: Reached target gnome-session-initialized.target - GNOME Session is initialized.
+nov. 06 16:53:34 MonOrdinateur systemd[1315]: gnome-session-x11-services.target - GNOME session X11 services is inactive.
+nov. 06 16:53:34 MonOrdinateur systemd[1315]: gnome-session-x11-services-ready.target: Job gnome-session-x11-services-ready.target/verify-active failed with result 'dependency'.
+nov. 06 16:53:34 MonOrdinateur systemd[1315]: Reached target gnome-session@ubuntu.target - GNOME Session (session: ubuntu).
+nov. 06 16:53:34 MonOrdinateur systemd[1315]: Starting gnome-session-signal-init.service - Signal initialization done to GNOME Session Manager...
+nov. 06 16:53:34 MonOrdinateur systemd[1315]: Finished gnome-session-signal-init.service - Signal initialization done to GNOME Session Manager.
+nov. 06 16:53:34 MonOrdinateur systemd[1315]: Started app-gnome-spice\x2dvdagent-1693.scope - Application launched by gnome-session-binary.
+nov. 06 16:53:34 MonOrdinateur systemd[1315]: Started app-gnome-xapp\x2dsn\x2dwatcher-1723.scope - Application launched by gnome-session-binary.
+nov. 06 16:53:34 MonOrdinateur gnome-shell[1509]: Gio.UnixInputStream has been moved to a separate platform-specific library. Please update your code to use GioUnix.InputStream instead.
+nov. 06 16:53:35 MonOrdinateur gnome-shell[1509]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+nov. 06 16:53:35 MonOrdinateur gnome-session-binary[1475]: Entering running state
+nov. 06 16:53:35 MonOrdinateur systemd[1315]: Started app-gnome-im\x2dlaunch-1778.scope - Application launched by gnome-session-binary.
+nov. 06 16:53:35 MonOrdinateur gnome-session[1475]: gnome-session-binary[1475]: GnomeDesktop-WARNING: Could not create transient scope for PID 1810: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+nov. 06 16:53:35 MonOrdinateur gnome-session-binary[1475]: GnomeDesktop-WARNING: Could not create transient scope for PID 1810: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+nov. 06 16:53:35 MonOrdinateur systemd[1315]: Started app-gnome-org.gnome.Evolution\x2dalarm\x2dnotify-1805.scope - Application launched by gnome-session-binary.
+nov. 06 16:53:35 MonOrdinateur systemd[1315]: Started app-gnome-org.gnome.SettingsDaemon.DiskUtilityNotify-1780.scope - Application launched by gnome-session-binary.
+nov. 06 16:53:35 MonOrdinateur systemd[1315]: Started app-gnome-snap\x2duserd\x2dautostart-1826.scope - Application launched by gnome-session-binary.
+nov. 06 16:53:35 MonOrdinateur systemd[1315]: Started app-gnome-ubuntu\x2dreport\x2don\x2dupgrade-1816.scope - Application launched by gnome-session-binary.
+nov. 06 16:53:35 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating via systemd: service name='org.gtk.vfs.UDisks2VolumeMonitor' unit='gvfs-udisks2-volume-monitor.service' requested by ':1.34' (uid=1000 pid=1509 comm="/usr/bin/gnome-shell" label="unconfined")
+nov. 06 16:53:35 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating via systemd: service name='org.gnome.evolution.dataserver.Calendar8' unit='evolution-calendar-factory.service' requested by ':1.40' (uid=1000 pid=1644 comm="/usr/libexec/gnome-shell-calendar-server" label="unconfined")
+nov. 06 16:53:35 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating via systemd: service name='org.gtk.vfs.MTPVolumeMonitor' unit='gvfs-mtp-volume-monitor.service' requested by ':1.34' (uid=1000 pid=1509 comm="/usr/bin/gnome-shell" label="unconfined")
+nov. 06 16:53:35 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating via systemd: service name='org.gtk.vfs.AfcVolumeMonitor' unit='gvfs-afc-volume-monitor.service' requested by ':1.34' (uid=1000 pid=1509 comm="/usr/bin/gnome-shell" label="unconfined")
+nov. 06 16:53:35 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating via systemd: service name='org.gtk.vfs.GPhoto2VolumeMonitor' unit='gvfs-gphoto2-volume-monitor.service' requested by ':1.34' (uid=1000 pid=1509 comm="/usr/bin/gnome-shell" label="unconfined")
+nov. 06 16:53:35 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating via systemd: service name='org.gtk.vfs.GoaVolumeMonitor' unit='gvfs-goa-volume-monitor.service' requested by ':1.34' (uid=1000 pid=1509 comm="/usr/bin/gnome-shell" label="unconfined")
+nov. 06 16:53:35 MonOrdinateur polkitd[978]: Registered Authentication Agent for unix-session:1 (system bus name :1.40 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale fr_FR.UTF-8)
+nov. 06 16:53:35 MonOrdinateur gnome-shell[1509]: Remote desktop connections while screen is locked are now ENABLED
+nov. 06 16:53:35 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating via systemd: service name='ca.desrt.dconf' unit='dconf.service' requested by ':1.34' (uid=1000 pid=1509 comm="/usr/bin/gnome-shell" label="unconfined")
+nov. 06 16:53:35 MonOrdinateur dbus-daemon[951]: [system] Activating via systemd: service name='org.freedesktop.GeoClue2' unit='geoclue.service' requested by ':1.40' (uid=1000 pid=1509 comm="/usr/bin/gnome-shell" label="unconfined")
+nov. 06 16:53:36 MonOrdinateur gnome-shell[1509]: Install Poppler for proper fallback pdf thumbnailing 
+nov. 06 16:53:36 MonOrdinateur systemd[1315]: Reached target gnome-session.target - GNOME Session.
+nov. 06 16:53:36 MonOrdinateur systemd[1315]: Reached target gnome-session-wayland@ubuntu.target - GNOME Wayland Session (session: ubuntu).
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: loading default theme (Adwaita)
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur fwupd[2099]: 15:53:37.534 FuPluginUefiCapsule  SMBIOS BIOS Characteristics Extension Byte 2 is invalid -- UEFI specification is unsupported, but /sys/firmware/efi exists!
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: GNOME Shell started at Fri Nov 06 2026 16:53:34 GMT+0100 (heure normale d’Europe centrale)
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: Registering session with GDM
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: Launching Adw-DING process
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: Adw-DING enabled.
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: com.desktop.dingextension DBus Name Acquired
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: Adw-DING: (gjs:2147): Gjs-Console-CRITICAL **: 16:53:37.890: Install Poppler for proper fallback pdf thumbnailing 
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: Adw-DING:  Error: Requiring Poppler, version none: Typelib file for namespace 'Poppler' (any version) not found
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:37 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: Launching DING process
+nov. 06 16:53:38 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating via systemd: service name='org.freedesktop.portal.Desktop' unit='xdg-desktop-portal.service' requested by ':1.86' (uid=1000 pid=2147 comm="gjs -m /home/mapomme/.local/share/gnome-shell/exte" label="unconfined")
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:38 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating service name='org.gnome.Nautilus' requested by ':1.87' (uid=1000 pid=2162 comm="gjs /usr/share/gnome-shell/extensions/ding@rasters" label="desktop-icons-ng (unconfined)")
+nov. 06 16:53:39 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating service name='org.gnome.ArchiveManager1' requested by ':1.87' (uid=1000 pid=2162 comm="gjs /usr/share/gnome-shell/extensions/ding@rasters" label="desktop-icons-ng (unconfined)")
+nov. 06 16:53:39 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating via systemd: service name='org.gtk.vfs.Metadata' unit='gvfs-metadata.service' requested by ':1.87' (uid=1000 pid=2162 comm="gjs /usr/share/gnome-shell/extensions/ding@rasters" label="desktop-icons-ng (unconfined)")
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: Detected async api for thumbnails
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: (gjs:2162): Gjs-WARNING **: 16:53:39.338: GLib.unix_signal_add has been moved to a separate platform-specific library. Please update your code to use GLibUnix.signal_add instead.
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: 0 DesktopManager() ["/usr/share/gnome-shell/extensions/ding@rastersoft.com/app/desktopManager.js":264:12]
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: 1 anonymous() ["/usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js":180:25]
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: 2 anonymous() ["/usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js":197:20]
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: 3 <TOP LEVEL> ["/usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js":206:12]
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: ** Message: 16:53:39.424: Connecting to org.freedesktop.Tracker3.Miner.Files
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: DBus interface for Switcheroo control (net.hadess.SwitcherooControl) is now available.
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: DBus interface for Gvfs daemon (org.gtk.vfs.Metadata) is now available.
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: Received notification for window. 0 notifications remaining.
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: DBus interface for Nautilus (org.gnome.Nautilus.FileOperations2) is now available.
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: DBus interface for Nautilus (org.freedesktop.FileManager1) is now available.
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: Adw-DING: Gjs-Console-Message: 16:53:39.678: Local install detected, updating icon cache...
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: DBus interface for File-roller (org.gnome.ArchiveManager1) is now available.
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: Adw-DING: Gjs-Console-Message: 16:53:39.785: System does not support accent colors
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: Adw-DING: Gjs-Console-Message: 16:53:39.794: System animations are enabled
+nov. 06 16:53:39 MonOrdinateur gnome-shell[1509]: DING: GNOME nautilus 46.4
+nov. 06 16:53:40 MonOrdinateur gnome-shell[1509]: Adw-DING: Gjs-Console-Message: 16:53:40.000: Already up-to-date: com.desktop.ding.svg
+nov. 06 16:53:40 MonOrdinateur gnome-shell[1509]: Adw-DING: Gjs-Console-Message: 16:53:40.037: Already up-to-date: com.desktop.ding.desktop
+nov. 06 16:53:40 MonOrdinateur gnome-shell[1509]: Making Wayland window type Desktop with Meta.WaylandClient API
+nov. 06 16:54:34 MonOrdinateur systemd[1315]: Started app-gnome-ubuntu\x2dadvantage\x2dnotification-2396.scope - Application launched by gnome-session-binary.
+nov. 06 16:54:34 MonOrdinateur systemd[1315]: Started app-gnome-update\x2dnotifier-2393.scope - Application launched by gnome-session-binary.
+nov. 06 16:54:36 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:54:36 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 16:55:34 MonOrdinateur systemd[1315]: Started app-gnome-org.gnome.DejaDup.Monitor-2443.scope - Application launched by gnome-session-binary.
+nov. 06 17:03:31 MonOrdinateur gnome-shell[1509]: Could not open device /dev/input/event16: Could not get device info for path /dev/input/event16: Aucun fichier ou dossier de ce nom
+nov. 06 17:03:31 MonOrdinateur gnome-shell[1509]: Could not open device /dev/input/event14: Could not get device info for path /dev/input/event14: Aucun fichier ou dossier de ce nom
+nov. 06 17:03:31 MonOrdinateur gnome-shell[1509]: Could not open device /dev/input/event13: GDBus.Error:System.Error.ENODEV: No such device
+nov. 06 17:03:31 MonOrdinateur gnome-shell[1509]: Could not open device /dev/input/event15: Could not get device info for path /dev/input/event15: Aucun fichier ou dossier de ce nom
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: Could not open device /dev/input/event15: Could not get device info for path /dev/input/event15: Aucun fichier ou dossier de ce nom
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: Could not open device /dev/input/event14: GDBus.Error:System.Error.ENODEV: No such device
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: Could not open device /dev/input/event13: GDBus.Error:System.Error.ENODEV: No such device
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:32 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:38 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:03:50 MonOrdinateur gnome-shell[1509]: DING: (gjs:2162): Gdk-WARNING **: 17:03:50.259: Tried to map a popup with a non-top most parent
+nov. 06 17:04:30 MonOrdinateur systemd[1315]: Started app-gnome-org.gnome.Terminal-2756.scope - Application launched by gnome-shell.
+nov. 06 17:04:31 MonOrdinateur gnome-shell[1509]: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+nov. 06 17:05:22 MonOrdinateur systemd[1315]: Started app-gnome-org.gnome.Terminal-3900.scope - Application launched by gnome-shell.
+nov. 06 17:05:22 MonOrdinateur gnome-shell[1509]: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+nov. 06 17:05:24 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating service name='org.gnome.Shell.Extensions' requested by ':1.130' (uid=1000 pid=3923 comm="gnome-extensions enable ubuntu-dock@ubuntu.com" label="unconfined")
+nov. 06 17:05:24 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Successfully activated service 'org.gnome.Shell.Extensions'
+nov. 06 17:05:24 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating service name='org.freedesktop.FileManager1' requested by ':1.34' (uid=1000 pid=1509 comm="/usr/bin/gnome-shell" label="unconfined")
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:24 MonOrdinateur gnome-shell[1509]: cogl_framebuffer_set_viewport: assertion 'width > 0 && height > 0' failed
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+nov. 06 17:05:25 MonOrdinateur gnome-shell[1509]: Window manager warning: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+nov. 06 17:17:54 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating service name='org.gnome.Shell.Extensions' requested by ':1.134' (uid=1000 pid=4127 comm="gnome-extensions list --details" label="unconfined")
+nov. 06 17:17:54 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Successfully activated service 'org.gnome.Shell.Extensions'
+nov. 06 17:22:13 MonOrdinateur systemd[1315]: Started app-gnome-com.mattjakeman.ExtensionManager-4208.scope - Application launched by gnome-shell.
+nov. 06 17:22:14 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Activating service name='org.gnome.Shell.Extensions' requested by ':1.139' (uid=1000 pid=4212 comm="/usr/bin/extension-manager" label="unconfined")
+nov. 06 17:22:14 MonOrdinateur dbus-daemon[1339]: [session uid=1000 pid=1339] Successfully activated service 'org.gnome.Shell.Extensions'
+nov. 06 17:22:14 MonOrdinateur gnome-shell[1509]: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+
+========== 9. SERVICES UTILISATEUR EN ECHEC ==========
+  UNIT LOAD ACTIVE SUB DESCRIPTION
+
+0 loaded units listed.
+
+========== 10. SERVICES GNOME ==========
+  UNIT                      LOAD      ACTIVE   SUB     DESCRIPTION              
+  dbus.service              loaded    active   running D-Bus User Message Bus
+  dconf.service             loaded    active   running User preferences database
+  dirmngr.service           loaded    inactive dead    GnuPG network certificat…
+  evolution-addressbook-fa… loaded    active   running Evolution address book s…
+  evolution-calendar-facto… loaded    active   running Evolution calendar servi…
+  evolution-source-registr… loaded    active   running Evolution source registry
+  filter-chain.service      loaded    active   running PipeWire filter chain da…
+  gcr-ssh-agent.service     loaded    active   running GCR ssh-agent wrapper
+  gnome-initial-setup-copy… loaded    inactive dead    GNOME Initial Setup Copy…
+  gnome-initial-setup-firs… loaded    inactive dead    GNOME Initial Setup
+● gnome-initial-setup.serv… not-found inactive dead    gnome-initial-setup.serv…
+  gnome-keyring-daemon.ser… loaded    active   running GNOME Keyring daemon
+  gnome-session-failed.ser… loaded    inactive dead    GNOME Session Failed loc…
+  gnome-session-manager@gn… loaded    inactive dead    GNOME Session Manager (s…
+  gnome-session-manager@gn… loaded    inactive dead    GNOME Session Manager (s…
+  gnome-session-manager@ub… loaded    active   running GNOME Session Manager (s…
+  gnome-session-monitor.se… loaded    active   running Monitor Session leader f…
+  gnome-session-restart-db… loaded    inactive dead    Restart DBus after GNOME…
+  gnome-session-signal-ini… loaded    inactive dead    Signal initialization do…
+  gnome-terminal-server.se… loaded    active   running GNOME Terminal Server
+  gpg-agent.service         loaded    inactive dead    GnuPG cryptographic agen…
+  gvfs-afc-volume-monitor.… loaded    active   running Virtual filesystem servi…
+  gvfs-daemon.service       loaded    active   running Virtual filesystem servi…
+  gvfs-goa-volume-monitor.… loaded    active   running Virtual filesystem servi…
+  gvfs-gphoto2-volume-moni… loaded    active   running Virtual filesystem servi…
+  gvfs-metadata.service     loaded    active   running Virtual filesystem metad…
+  gvfs-mtp-volume-monitor.… loaded    active   running Virtual filesystem servi…
+  gvfs-udisks2-volume-moni… loaded    active   running Virtual filesystem servi…
+  keyboxd.service           loaded    inactive dead    GnuPG public key managem…
+  launchpadlib-cache-clean… loaded    inactive dead    Clean up old files in th…
+  org.freedesktop.IBus.ses… loaded    active   running IBus Daemon for GNOME
+  org.gnome.SettingsDaemon… loaded    active   running GNOME accessibility serv…
+  org.gnome.SettingsDaemon… loaded    active   running GNOME color management s…
+  org.gnome.SettingsDaemon… loaded    active   running GNOME date & time service
+  org.gnome.SettingsDaemon… loaded    active   running GNOME maintenance of exp…
+  org.gnome.SettingsDaemon… loaded    active   running GNOME keyboard configura…
+  org.gnome.SettingsDaemon… loaded    active   running GNOME keyboard shortcuts…
+  org.gnome.SettingsDaemon… loaded    active   running GNOME power management s…
+  org.gnome.SettingsDaemon… loaded    active   running GNOME printer notificati…
+  org.gnome.SettingsDaemon… loaded    active   running GNOME RFKill support ser…
+  org.gnome.SettingsDaemon… loaded    active   running GNOME FreeDesktop screen…
+  org.gnome.SettingsDaemon… loaded    active   running GNOME file sharing servi…
+  org.gnome.SettingsDaemon… loaded    active   running GNOME smartcard service
+  org.gnome.SettingsDaemon… loaded    active   running GNOME sound sample cachi…
+  org.gnome.SettingsDaemon… loaded    inactive dead    GNOME USB protection ser…
+  org.gnome.SettingsDaemon… loaded    active   running GNOME Wacom tablet suppo…
+  org.gnome.SettingsDaemon… loaded    inactive dead    GNOME XSettings service
+  org.gnome.Shell-disable-… loaded    inactive dead    Disable GNOME Shell exte…
+  org.gnome.Shell@wayland.… loaded    active   running GNOME Shell on Wayland
+  org.gnome.Shell@x11.serv… loaded    inactive dead    GNOME Shell on X11
+● pipewire-media-session.s… not-found inactive dead    pipewire-media-session.s…
+  pipewire-pulse.service    loaded    active   running PipeWire PulseAudio
+● pipewire-session-manager… not-found inactive dead    pipewire-session-manager…
+  pipewire.service          loaded    active   running PipeWire Multimedia Serv…
+  pk-debconf-helper.service loaded    inactive dead    debconf communication se…
+● pulseaudio.service        not-found inactive dead    pulseaudio.service
+  session-migration.service loaded    inactive dead    Session Migration
+  snap.firmware-updater.fi… loaded    inactive dead    Service for snap applica…
+  snap.snapd-desktop-integ… loaded    active   running Service for snap applica…
+  snapd.session-agent.serv… loaded    inactive dead    snapd user session agent
+  speech-dispatcher.service loaded    inactive dead    Common interface to spee…
+  ssh-agent.service         loaded    inactive dead    OpenSSH Agent
+● systemd-remount-fs.servi… not-found inactive dead    systemd-remount-fs.servi…
+  tracker-miner-fs-3.servi… loaded    active   running Tracker file system data…
+  ubuntu-report.service     loaded    inactive dead    Ubuntu report sends pend…
+  update-notifier-crash.se… loaded    inactive dead    Notification regarding a…
+  update-notifier-release.… loaded    inactive dead    Notification regarding a…
+  user-session-migration.s… loaded    inactive dead    User Session Migration
+  wireplumber.service       loaded    active   running Multimedia Service Sessi…
+  xdg-desktop-portal-gnome… loaded    active   running Portal service (GNOME im…
+  xdg-desktop-portal-gtk.s… loaded    active   running Portal service (GTK/GNOM…
+  xdg-desktop-portal-rewri… loaded    inactive dead    Rewrite dynamic launcher…
+  xdg-desktop-portal.servi… loaded    active   running Portal service
+  xdg-document-portal.serv… loaded    active   running flatpak document portal …
+  xdg-permission-store.ser… loaded    active   running sandboxed app permission…
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+75 loaded units listed.
+To show all installed unit files use 'systemctl list-unit-files'.
+
+######## FIN SEQUENCE 2 ########
+
